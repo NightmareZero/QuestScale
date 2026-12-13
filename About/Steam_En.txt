@@ -1,0 +1,18 @@
+[h1]Quest Scale[/h1]
+
+Tired of lending out half your colony or finding room for a sprawling monument? Quest Scale lets you limit what quests ask for without disabling those quests outright.
+
+[h2]Features[/h2]
+[list]
+[*][b]Colonist limits[/b]: Set a percentage and a fixed headcount cap for pawn lending, bandit camp missions, and shuttle-based ancient complex missions. By default, quests can request up to [b]25%[/b] of eligible colonists, capped at [b]5[/b]. The percentage rounds down; if the cap is below one, the quest will not normally generate.
+[*][b]Separate child and slave exclusions[/b]: Both are enabled by default and apply to pawn lending headcounts and generation checks. The two combat missions already exclude children and slaves in vanilla. Disabling either option does not change vanilla shuttle boarding rules.
+[*][b]Resource value limits[/b]: Scale down monument blueprints (including monument decrees and monuments in royal heir change quests) and beggar donation requests. The default budget is [b]5%[/b] of the target map's wealth, capped at [b]5,000 silver in market value[/b]. Monument costs are estimated using the cheapest materials, with a one-tile wooden floor as a fallback for very low budgets.
+[/list]
+
+The colonist and resource limits can be toggled independently. When enabled, each uses the lower of the percentage-based limit and the fixed cap. Find them under [b]Options → Mod Settings → Quest Scale[/b].
+
+[h2]Version and requirements[/h2]
+[list]
+[*]Supports [b]RimWorld 1.7[/b]. Requires [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url].
+[*]Only affects newly generated, supported quests. Existing quests and global colony wealth are unchanged. DLC quests still require their respective DLCs.
+[/list]

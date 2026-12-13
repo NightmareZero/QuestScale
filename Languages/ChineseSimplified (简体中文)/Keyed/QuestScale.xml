@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<NzQuestScale_Name>任务规模</NzQuestScale_Name>
+	<NzQuestScale_Intro>仅影响新任务：匪徒营地、穿梭机远古复合体、人力借调、纪念碑和乞丐捐赠。人数与财富均取比例上限和固定上限中的较低值。</NzQuestScale_Intro>
+	<NzQuestScale_Eligibility>关闭排除开关时恢复原版资格规则；战斗任务原版已排除儿童与奴隶。</NzQuestScale_Eligibility>
+	<NzQuestScale_ExcludeChildren>计算任务人口时排除儿童和婴儿</NzQuestScale_ExcludeChildren>
+	<NzQuestScale_ExcludeSlaves>计算任务人口时排除奴隶</NzQuestScale_ExcludeSlaves>
+	<NzQuestScale_LimitPopulation>限制任务要求的殖民者人数</NzQuestScale_LimitPopulation>
+	<NzQuestScale_PopulationPercent>最多占用殖民者（%）</NzQuestScale_PopulationPercent>
+	<NzQuestScale_MaxColonists>殖民者人数上限</NzQuestScale_MaxColonists>
+	<NzQuestScale_LimitWealth>限制任务要求的资源价值</NzQuestScale_LimitWealth>
+	<NzQuestScale_WealthPercent>最多占用殖民地财富（%）</NzQuestScale_WealthPercent>
+	<NzQuestScale_MaxWealth>资源总价值上限（银币价值）</NzQuestScale_MaxWealth>
+	<NzQuestScale_LimitNotes>人数向下取整；不足 1 人时，正常生成流程不选该任务。纪念碑按最低材料市价计，极低预算下保留一格木地板。</NzQuestScale_LimitNotes>
+</LanguageData>

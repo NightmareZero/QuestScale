@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<NzQuestScale_Name>Quest Scale</NzQuestScale_Name>
+	<NzQuestScale_Intro>Only affects new quests: bandit camps, shuttle ancient complexes, pawn lending, monuments, and beggar donations. Each limit uses the lower of the percentage and the fixed cap.</NzQuestScale_Intro>
+	<NzQuestScale_Eligibility>Disabling an exclusion restores vanilla eligibility. Combat missions already exclude children and slaves.</NzQuestScale_Eligibility>
+	<NzQuestScale_ExcludeChildren>Exclude children and babies from quest population counts</NzQuestScale_ExcludeChildren>
+	<NzQuestScale_ExcludeSlaves>Exclude slaves from quest population counts</NzQuestScale_ExcludeSlaves>
+	<NzQuestScale_LimitPopulation>Limit the number of colonists requested</NzQuestScale_LimitPopulation>
+	<NzQuestScale_PopulationPercent>Maximum share of colonists (%)</NzQuestScale_PopulationPercent>
+	<NzQuestScale_MaxColonists>Maximum colonists</NzQuestScale_MaxColonists>
+	<NzQuestScale_LimitWealth>Limit the value of resources requested</NzQuestScale_LimitWealth>
+	<NzQuestScale_WealthPercent>Maximum share of colony wealth (%)</NzQuestScale_WealthPercent>
+	<NzQuestScale_MaxWealth>Maximum resource value (in silver)</NzQuestScale_MaxWealth>
+	<NzQuestScale_LimitNotes>Population limits round down. Quests requiring a colonist do not normally generate below one. Monument estimates use the cheapest materials, with a one-tile wood floor as the minimum.</NzQuestScale_LimitNotes>
+</LanguageData>
